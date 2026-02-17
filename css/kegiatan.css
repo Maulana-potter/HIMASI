@@ -1,0 +1,198 @@
+body{
+    background-color: #E4F0FF;
+}
+/* header */
+.header{
+    display: flex;
+    background-color: transparent;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    position: fixed;
+    width: 1294px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+}
+.logo img{
+    width: 40px;
+    height: 40px;
+}
+.logo-nama{
+    font-size: 16px;
+    font-family: 'poppins', sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    margin-left: 10px;
+}
+.logo :hover{
+    color: #628ECB;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+    color: #fff;
+}
+.navbar a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    font-family: 'roboto', sans-serif;
+    font-weight: bold;
+    padding: 8px 15px;
+}
+.navbar a:hover{
+    background-color: #fff;
+    color: #628ECB;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+/* home*/
+.home{
+    background-size: 100%;
+    background-image: url('../assets/home/DSC_0114.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+}
+.home-content{
+    text-align: center;
+    color: #fff;
+    padding-top: 210px;
+}
+.home-content h1{
+    font-size: 48px;
+    font-family: 'rubik mono one', sans-serif;
+    font-weight: 700;
+    margin: 0;
+}
+.home-content p{
+    font-size: 16px;
+    font-family: 'roboto', sans-serif;
+    width: 500px;
+    margin: 20px auto 0;
+}
+
+/* footer */
+.footer{
+    background: #8AAEE0;
+    height:300px;
+    margin-top: 350px;
+    align-items: flex-end;
+}
+.footer-himasi{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    gap: 10px;
+    padding: 50px 400px;
+}
+.footer-himasi img{
+    margin-top: 5px;
+    width: 50px;
+    height: 50px;
+}
+.footer-himasi h3{
+    font-size: 20px;
+    font-family: 'poppins', sans-serif;
+    font-weight: bold;
+    color: #fff;
+}
+.footer-park{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    gap: 350px;
+}
+.footer-sosmed{
+    display: flex;
+    width: 150px;
+    flex-direction: column;
+    text-align: center;
+    margin-left: 125px;
+    margin-top: -70px;
+}
+.footer-sosmed h5{
+    font-size: 15px;
+    font-family: 'poppins', sans-serif;
+    color: #fff;
+}
+.sosmed-line{
+    margin-top: -20px;
+    margin-left: 20px;
+    width: 110px;
+    height: 2px;
+    background-color: black;
+}
+.sosmed-icon{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 10px;
+}
+.sosmed-icon a{
+    color: #8AAEE0;
+    font-size: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding-top: 5px;
+    font-size: 20px;
+    height: 24px;
+    width: 24px;
+}
+
+.footer-kontak{
+    display: flex;
+    flex-direction: column;
+    margin-top: -100px;
+    gap: 10px;
+}
+.footer-kontak h5{
+    font-size: 20px;
+    font-family: 'poppins', sans-serif;
+    color: #fff;
+}
+.kontak-icon{
+    display: flex;
+    flex-direction: column;
+    margin-top: -30px;
+    color: #fff;
+}
+.kontak-icon a{
+    display: flex;
+    gap: 10px;
+    align-items: start;
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+}
+.footer-kontak p{
+    margin-top: -3px;
+}
+.footer-by{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    gap: 10px;
+}
+.footer-lineby{
+    width: 1000px;
+    height: 2px;
+    background-color: black;
+}
+.footer-by a{
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+}
